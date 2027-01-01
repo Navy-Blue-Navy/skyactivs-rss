@@ -5,14 +5,22 @@
     <link>https://www.skyactivs.com/news</link>
     <description>マツダスカイアクティブズ広島公式サイトのNEWS</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:08:10 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:42:33 +0900</lastBuildDate>
     <item>
-      <title>【当日情報】リーグワンホストゲーム#2 レッドハリケーンズ大阪戦</title>
+      <title>【当日情報】リーグワンホストゲーム#2 レッドハリケーンズ大阪戦（ 1.1 更新）</title>
       <link>https://www.skyactivs.com/news/5385</link>
       <description>カテゴリ: GAME / マツダスカイアクティブズ広島</description>
-      <pubDate>Mon, 28 Dec 2026 12:00:00 +0900</pubDate>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
       <category>GAME</category>
       <guid isPermaLink="false">e3bb1fe88028be76fde5d18bc8f10c5f8a492120beb9b3951a435c472c0a2c18</guid>
+    </item>
+    <item>
+      <title>2027年新年のご挨拶</title>
+      <link>https://www.skyactivs.com/news/5473</link>
+      <description>カテゴリ: TEAM / マツダスカイアクティブズ広島</description>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate>
+      <category>TEAM</category>
+      <guid isPermaLink="false">7c4297d312af61df6d530706dac947a368722cd8489a052d4493348721b9f304</guid>
     </item>
     <item>
       <title>2026-27シーズン入団選手(追加)および退団スタッフのお知らせ</title>
@@ -21,6 +29,30 @@
       <pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
       <category>TEAM</category>
       <guid isPermaLink="false">758c95b071f706b06e7fef83daabfda5964c7dc4ce3953eb9570f8f7f81b62cb</guid>
+    </item>
+    <item>
+      <title>「マツダわくわくキッズ園」クリスマス会に参加しました</title>
+      <link>https://www.skyactivs.com/news/5499</link>
+      <description>カテゴリ: ACTIVITY / マツダスカイアクティブズ広島</description>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0900</pubDate>
+      <category>ACTIVITY</category>
+      <guid isPermaLink="false">f0e38dec45e273cbe92ee453da9307d77cea71c13d9b24fe9747ad41573e6227</guid>
+    </item>
+    <item>
+      <title>「広島女学院ゲーンス幼稚園」にてラグビー体験会を実施しました</title>
+      <link>https://www.skyactivs.com/news/5488</link>
+      <description>カテゴリ: ACTIVITY / マツダスカイアクティブズ広島</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0900</pubDate>
+      <category>ACTIVITY</category>
+      <guid isPermaLink="false">d5a2b7023e5dceec30a963994ae3dfddbb1a1aa50f270b6f1e5daea6c471e384</guid>
+    </item>
+    <item>
+      <title>広島ドラゴンフライズ「マツダマッチデー」に参加しました</title>
+      <link>https://www.skyactivs.com/news/5478</link>
+      <description>カテゴリ: ACTIVITY / マツダスカイアクティブズ広島</description>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0900</pubDate>
+      <category>ACTIVITY</category>
+      <guid isPermaLink="false">c096f1eff58d3dfe3f76f5cd22033e0200efb33cfead1c8ffa4b11c49b7157e4</guid>
     </item>
     <item>
       <title>【メンバー発表】vs豊田自動織機シャトルズ愛知</title>
